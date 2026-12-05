@@ -19,3 +19,10 @@ Full source (106 files) is in **[rike-source.zip](rike-source.zip)** — React 1
 unzip rike-source.zip && cd rike
 npm install
 npm run dev
+```
+
+## The prompt that built it
+
+> 做一个移动端优先的「每日专注 + 习惯打卡」小应用：首页把今天的习惯列成可点的卡片，点一下即打卡并累计连续天数；顶部是番茄钟，刷新页面后继续计时；下方是最近 12 周的坚持热力图。数据全部存 localStorage，可离线使用、可安装为 PWA。深色主题，按钮适合拇指点击，不需要登录和后端，界面用中文。
+
+Generated in one Grok Build session (~13 min), then exported.
